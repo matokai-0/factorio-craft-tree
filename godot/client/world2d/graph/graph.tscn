@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://6uftx04n8k3h"]
+
+[ext_resource type="Script" uid="uid://bi6iyjk0gvwdj" path="res://client/world2d/graph/graph.gd" id="1_wb8r7"]
+
+[node name="Graph" type="Node2D" unique_id=1581485832]
+script = ExtResource("1_wb8r7")
+
+[node name="Lines" type="Node2D" parent="." unique_id=291588750]
+
+[node name="Recipes" type="Node2D" parent="." unique_id=1640750723]
+
+[node name="Control" type="Control" parent="." unique_id=1315782912]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=145502937]
+layout_mode = 0
+offset_right = 1024.0
+offset_bottom = 512.0
+
+[node name="BChangeGraph" type="Button" parent="Control/VBoxContainer" unique_id=1089746276]
+layout_mode = 2
+size_flags_vertical = 3
+text = "change_graph_type"
+
+[node name="LEGraphDistance" type="LineEdit" parent="Control/VBoxContainer" unique_id=423800376]
+layout_mode = 2
+size_flags_vertical = 3
+placeholder_text = "distance (default 8)"
+alignment = 1
+
+[connection signal="pressed" from="Control/VBoxContainer/BChangeGraph" to="." method="_on_b_change_graph_pressed"]
+[connection signal="text_submitted" from="Control/VBoxContainer/LEGraphDistance" to="." method="_on_le_graph_distance_text_submitted"]

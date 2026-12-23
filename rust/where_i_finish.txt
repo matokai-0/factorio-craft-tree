@@ -1,0 +1,9 @@
+
+
+все это делается для годот функций:
+get_recipe_consumed
+get_recipe_used
+
+после чего реализовать это в:
+table + ui
+world_2d

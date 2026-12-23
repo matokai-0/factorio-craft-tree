@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c5spmaps12xb1"]
+
+[ext_resource type="Script" uid="uid://hi8wlvegrb87" path="res://client/world2d/world2d.gd" id="1_edk66"]
+
+[node name="World2D" type="Node2D" unique_id=96157406]
+script = ExtResource("1_edk66")

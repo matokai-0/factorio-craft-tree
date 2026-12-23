@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cs6uigt50pfuj"]
+
+[ext_resource type="Script" uid="uid://cob3m8y4owsfe" path="res://client/world2d/camera/camera.gd" id="1_f200e"]
+
+[node name="Camera" type="Camera2D" unique_id=511500716]
+script = ExtResource("1_f200e")

@@ -1,0 +1,7 @@
+[gd_resource type="CanvasTexture" format=3 uid="uid://c2bxvlo6amk3p"]
+
+[ext_resource type="Texture2D" uid="uid://bl2b54hnx84t2" path="res://client/data/Sprite-0002.png" id="1_3jotw"]
+
+[resource]
+diffuse_texture = ExtResource("1_3jotw")
+texture_repeat = 2

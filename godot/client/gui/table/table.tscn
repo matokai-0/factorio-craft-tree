@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://cjmhey3sitn3t"]
+
+[ext_resource type="Script" uid="uid://b36pb36q2p4m4" path="res://client/gui/table/table.gd" id="1_t5gfh"]
+
+[node name="Table" type="Control" unique_id=1209820620]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_t5gfh")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1023118285]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MarginContainer" unique_id=1922573711]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer" unique_id=1537974949]
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/ScrollContainer/VBoxContainer" unique_id=2064403060]
+layout_mode = 2
+
+[node name="BName" type="Button" parent="MarginContainer/ScrollContainer/VBoxContainer/HBoxContainer" unique_id=866549722]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "name"
+
+[node name="BConsume" type="Button" parent="MarginContainer/ScrollContainer/VBoxContainer/HBoxContainer" unique_id=1850631654]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "consume"
+
+[node name="BUse" type="Button" parent="MarginContainer/ScrollContainer/VBoxContainer/HBoxContainer" unique_id=151453856]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "use"
+
+[node name="BConsumed" type="Button" parent="MarginContainer/ScrollContainer/VBoxContainer/HBoxContainer" unique_id=549289000]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "consumed"
+
+[node name="BUsed" type="Button" parent="MarginContainer/ScrollContainer/VBoxContainer/HBoxContainer" unique_id=1165220771]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "used"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/ScrollContainer/VBoxContainer" unique_id=1765383233]
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+
+[connection signal="pressed" from="MarginContainer/ScrollContainer/VBoxContainer/HBoxContainer/BName" to="." method="_on_b_name_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/VBoxContainer/HBoxContainer/BConsume" to="." method="_on_b_consume_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/VBoxContainer/HBoxContainer/BUse" to="." method="_on_b_use_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/VBoxContainer/HBoxContainer/BConsumed" to="." method="_on_b_consumed_pressed"]
+[connection signal="pressed" from="MarginContainer/ScrollContainer/VBoxContainer/HBoxContainer/BUsed" to="." method="_on_b_used_pressed"]

@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bmr0bdf5c1f5c"]
+
+[ext_resource type="Script" uid="uid://5fkm6y4eys74" path="res://client/gui/table/recipe.gd" id="1_aauma"]
+
+[node name="PanelContainer" type="PanelContainer" unique_id=944338023]
+clip_contents = true
+offset_right = 408.0
+offset_bottom = 23.0
+script = ExtResource("1_aauma")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1169967390]
+layout_mode = 2
+
+[node name="LName" type="Label" parent="HBoxContainer" unique_id=1781821222]
+custom_minimum_size = Vector2(256, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "name"
+
+[node name="LConsume" type="Label" parent="HBoxContainer" unique_id=1985978005]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+text = "consume"
+
+[node name="LUseEntity" type="Label" parent="HBoxContainer" unique_id=549073213]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+text = "use_entity"
+
+[node name="LConsumed" type="Label" parent="HBoxContainer" unique_id=2009320877]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+text = "consumed"
+
+[node name="LUsedEntity" type="Label" parent="HBoxContainer" unique_id=506884854]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+text = "used_entity"
