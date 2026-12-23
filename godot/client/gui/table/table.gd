@@ -51,7 +51,6 @@ func sort_by(indexes: Array[int]):
 	var names = CommonGlobals.data_raw.get_recipe_names()
 	var iteration = 0
 	for index in indexes:
-		var name = names[index]
 		fill_ui_recipe(iteration, names[index])
 		iteration += 1
 
