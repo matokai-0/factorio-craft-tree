@@ -69,6 +69,7 @@ func set_recipe(index: int, name: String):
 	if OS.is_debug_build(): direct_path += "/../Factorio/"
 	else: direct_path += "/../"
 	var path_ready = direct_path + CommonGlobals.data_raw.get_icon_path(name)
+	path_ready.replace("\\", "/")
 	recipe_world.set_icon(path_ready)
 
 func add_recipes_on_scene() -> int:
