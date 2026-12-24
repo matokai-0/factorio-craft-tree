@@ -1,5 +1,4 @@
 factorio craft tree
-------------
 
 how to use:
 1. download the archive.
@@ -18,5 +17,5 @@ how to get it:
 3. put the generated file in the same folder as the program.
 
 
-image:assets/image_1.png[graph]
-image:assets/image_2.png[table]
+image::assets/image_1.png[graph]
+image::assets/image_2.png[table]
