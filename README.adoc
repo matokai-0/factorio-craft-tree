@@ -1,22 +1,24 @@
 ==== Factorio craft tree
 
+**Factorio Crafting Recipe Relationship Visualization**
+
+Can display crafting relationships as a tree or neural network. Also includes a table with crafting recipe data.
+
 *how to use:*
 
 1. download the archive.
 2. extract it into the factorio folder (required for displaying icons).
 3. run it.
 
-----
 files
+----
 /data-raw-dump.json - all required factorio data.
 /factorio_craft_tree - executable.
 /librust_lib - lib :D
 ----
 
-
 image::assets/image_1.png[graph]
 image::assets/image_2.png[table]
-
 
 if you use mods, update the "data-raw-dump.json" file.
 how to get it:
