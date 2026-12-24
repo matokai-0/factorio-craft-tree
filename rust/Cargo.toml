@@ -10,7 +10,3 @@ crate-type = ["cdylib"]
 godot = "0.5.5"
 mato_tools = { git = "https://github.com/matokai-0/rust-mato-tools" }
 serde_json = "1.0.154"
-
-
-[target.x86_64-pc-windows-gnu]
-linker = "x86_64-w64-mingw32-gcc"
