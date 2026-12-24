@@ -2,7 +2,7 @@
 
 Factorio Crafting Recipe Relationship Visualization
 
-Can display crafting relationships as a tree or neural network. Also includes a table with crafting recipe data.
+Can display crafting relationships as a tree or neural network. Also includes a table.
 
 '''
 
