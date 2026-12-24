@@ -11,7 +11,7 @@ Can display crafting relationships as a tree or neural network. Also includes a 
 3. run it.
 
 files
-----
+
 ----
 /data-raw-dump.json - all required factorio data.
 /factorio_craft_tree - executable.
