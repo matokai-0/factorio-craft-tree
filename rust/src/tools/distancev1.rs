@@ -1,4 +1,4 @@
-// AI generated
+// ai generated
 use std::collections::HashMap;
 
 pub fn get_positions(
